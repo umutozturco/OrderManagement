@@ -1,0 +1,30 @@
+# ======================
+# Backend (.NET)
+# ======================
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.log
+
+# SQLite
+*.db
+*.db-shm
+*.db-wal
+
+# ======================
+# Frontend (Vite / React)
+# ======================
+client/node_modules/
+client/dist/
+client/.env
+
+# ======================
+# OS / Editor
+# ======================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.vs/
